@@ -1,1 +1,1 @@
-Welcome to the ktq wiki!
+## http://kotlinq.org
